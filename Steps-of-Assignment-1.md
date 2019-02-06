@@ -1,6 +1,5 @@
-----------------------------------------
-1. Swap file for Ec2 Ubuntu 16.04
-
+## 1. Swap file for Ec2 Ubuntu 16.04
+```
 -> Use the dd command to create a swap file on the root file system, where "bs" is the block size and "count" is the number of blocks. In this example the swap file is 500 MB:
 
 $ sudo dd if=/dev/zero of=/swapfile bs=500M count=1
@@ -25,7 +24,8 @@ $ swapon -s
 
 $ vi /etc/fstab
 $ /swapfile swap swap defaults 0 0
---------------------------------------------------------------------------------------------------
+```
+
 2. EBS volume attach to /app directory
 
 $ mkfs -t xfs /dev/xvdf
