@@ -39,3 +39,13 @@ To mount an attached volume automatically after reboot:
 
 UUID=88ff448a-628d-4e14-a897-f3a3f180f7e8  /app  xfs  defaults,nofail  0  2
 
+---------------------------------------------------------------------
+
+Changing Hostname
+
+$ hostnamectl set-hostname prodt.localdomain
+
+Edit /etc/hosts file: 127.0.0.1 localhost prodt.localdomain
+
+Reebot the server
+
